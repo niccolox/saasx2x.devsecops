@@ -1,0 +1,12 @@
+node_modules/
+.wrangler/
+.cloudflare/
+.env
+.env.*
+.dev.vars*
+private/
+*.log
+*.zip
+*.pem
+*.key
+__pycache__/

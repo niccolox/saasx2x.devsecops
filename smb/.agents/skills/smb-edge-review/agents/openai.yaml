@@ -1,0 +1,4 @@
+interface:
+  display_name: "Smb Edge Review"
+  short_description: "Help with Smb Edge Review tasks"
+  default_prompt: "Use $smb-edge-review for this SMB Cloudflare engagement."

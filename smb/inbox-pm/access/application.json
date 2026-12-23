@@ -1,0 +1,12 @@
+{
+  "type": "self_hosted",
+  "name": "SaaSX2x DevSecOps projects",
+  "domain": "devsecops.example.com",
+  "session_duration": "8h",
+  "policies": [{
+    "name": "Project owner",
+    "precedence": 1,
+    "decision": "allow",
+    "include": [{"email":{"email":"owner@example.com"}}]
+  }]
+}

@@ -1,0 +1,11 @@
+{
+  "name":"saasx2x-inbox-pm-staging",
+  "main":"src/worker.js",
+  "compatibility_date":"2026-12-01",
+  "workers_dev":false,
+  "preview_urls":false,
+  "vars":{"MAILBOX":"owner@example.com","REVIEWERS":"owner@example.com","MODEL":"@cf/openai/gpt-oss-20b"},
+  "ai":{"binding":"AI"},
+  "d1_databases":[{"binding":"DB","database_name":"inbox-pm-staging","database_id":"00000000-0000-4000-8000-000000000003"}],
+  "queues":{"consumers":[{"queue":"inbox-pm-staging","max_batch_size":3,"max_retries":3,"dead_letter_queue":"inbox-pm-failed-staging"}]}
+}

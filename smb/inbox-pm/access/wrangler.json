@@ -1,0 +1,9 @@
+{
+  "name": "saasx2x-devsecops-access",
+  "main": "index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{"pattern":"devsecops.example.com","custom_domain":true}],
+  "services": [{"binding":"PROJECT_PM","service":"saasx2x-inbox-pm-staging"}]
+}

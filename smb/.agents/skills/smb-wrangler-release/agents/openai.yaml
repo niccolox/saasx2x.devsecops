@@ -1,0 +1,4 @@
+interface:
+  display_name: "Smb Wrangler Release"
+  short_description: "Help with Smb Wrangler Release tasks"
+  default_prompt: "Use $smb-wrangler-release for this SMB Cloudflare engagement."

@@ -1,0 +1,48 @@
+{
+  "name": "acme-portal-production",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "observability": {
+    "enabled": true
+  },
+  "vars": {
+    "STAGE": "production"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "acme-db-production",
+      "database_id": "00000000-0000-4000-8000-000000000002"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "FILES",
+      "bucket_name": "acme-files-production"
+    }
+  ],
+  "kv_namespaces": [
+    {
+      "binding": "CACHE",
+      "id": "00000000000000000000000000000002"
+    }
+  ],
+  "queues": {
+    "producers": [
+      {
+        "binding": "JOBS",
+        "queue": "acme-jobs-production"
+      }
+    ],
+    "consumers": [
+      {
+        "queue": "acme-jobs-production",
+        "max_batch_size": 5,
+        "max_retries": 3,
+        "dead_letter_queue": "acme-failed-production"
+      }
+    ]
+  }
+}

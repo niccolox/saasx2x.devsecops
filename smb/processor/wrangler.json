@@ -1,0 +1,33 @@
+{
+  "name": "acme-processor-staging",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "containers": [
+    {
+      "name": "acme-check-staging",
+      "class_name": "FileCheck",
+      "scheduling_policy": "durable_object",
+      "images": {
+        "base": {
+          "dockerfile": "./Dockerfile"
+        }
+      }
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "CHECK",
+        "class_name": "FileCheck"
+      }
+    ]
+  },
+  "exports": {
+    "FileCheck": {
+      "type": "durable-object",
+      "storage": "sqlite"
+    }
+  }
+}

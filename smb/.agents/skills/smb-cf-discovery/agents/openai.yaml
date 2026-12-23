@@ -1,0 +1,4 @@
+interface:
+  display_name: "Smb Cf Discovery"
+  short_description: "Help with Smb Cf Discovery tasks"
+  default_prompt: "Use $smb-cf-discovery for this SMB Cloudflare engagement."

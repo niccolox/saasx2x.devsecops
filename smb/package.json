@@ -1,0 +1,19 @@
+{
+  "name": "saasx2x-smb",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "engines": {
+    "node": ">=24.2"
+  },
+  "scripts": {
+    "test": "node --test --test-isolation=none test/*.test.js inbox-pm/test/*.test.js",
+    "plan": "node scripts/plan.js",
+    "dry-run": "wrangler deploy --dry-run -c wrangler.staging.json",
+    "dev": "wrangler dev -c wrangler.staging.json",
+    "db:local": "wrangler d1 migrations apply DB --local -c wrangler.staging.json"
+  },
+  "devDependencies": {
+    "wrangler": "4.176.0"
+  }
+}

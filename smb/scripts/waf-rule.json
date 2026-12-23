@@ -1,0 +1,7 @@
+{
+ "ref":"smb_unsupported_method",
+ "description":"Pilot only. Reject TRACE on the file service.",
+ "expression":"(http.host eq \"files.example.com\" and http.request.method eq \"TRACE\")",
+ "action":"block",
+ "enabled":false
+}
